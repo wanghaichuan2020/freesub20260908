@@ -33,13 +33,16 @@ proxies:
   servername: pl2.omgcloud.ru
 - name: 🇵🇱 PL 04 - xiaohe
   type: vless
-  server: 144.31.171.12
-  port: 443
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  server: waw.projectcube.tech
+  port: 8443
+  uuid: b59f2a1e-e9a0-4faf-b04f-196a3ddabff3
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: pl2.omgcloud.ru
+  reality-opts:
+    public-key: B5-zPBBAI-UATY7rSvoggM1T65h9CfVw7yBluBNd-yI
+  servername: waw.projectcube.tech
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
