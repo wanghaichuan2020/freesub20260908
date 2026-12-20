@@ -6,45 +6,28 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
   type: vless
-  server: 104.16.230.132
-  port: 443
-  uuid: e4e408d6-0040-4a8f-81a7-ac4297c73a78
+  server: 104.26.12.31
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
   udp: true
-  tls: true
+  tls: false
   skip-cert-verify: true
-  servername: rangers-lawyer-intend-journalist.trycloudflare.com
   network: ws
   ws-opts:
-    path: /49d3ae2f3ff2755edf3df545
+    path: /
     headers:
-      Host: rangers-lawyer-intend-journalist.trycloudflare.com
-- name: 🌐 其他地区 (Other) 02 - xiaohe
-  type: vless
-  server: 104.16.231.132
-  port: 443
-  uuid: e4e408d6-0040-4a8f-81a7-ac4297c73a78
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: rangers-lawyer-intend-journalist.trycloudflare.com
-  network: ws
-  ws-opts:
-    path: /49d3ae2f3ff2755edf3df545
-    headers:
-      Host: rangers-lawyer-intend-journalist.trycloudflare.com
+      Host: free.nadun.store
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🌐 其他地区 (Other) 01 - xiaohe
-  - 🌐 其他地区 (Other) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
   - 🌐 其他地区 (Other) 01 - xiaohe
-  - 🌐 其他地区 (Other) 02 - xiaohe
 rules:
 - MATCH,PROXIES
