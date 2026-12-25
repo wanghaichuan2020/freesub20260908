@@ -5,20 +5,35 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  type: vless
-  server: 104.17.70.206
-  port: 8443
-  uuid: bb92a111-892e-48a9-ab64-18e263edd643
+  type: vmess
+  server: 104.16.231.132
+  port: 443
+  uuid: 430a785b-5eaf-42a8-83c0-7f08aa42639a
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: freenettunneling.sahanwickraramasinghe.tech
+  servername: scanned-besides-minute-automation.trycloudflare.com
   network: ws
   ws-opts:
-    path: /
+    path: /430a785b-5eaf-42a8-83c0-7f08aa42639a-vm
     headers:
-      Host: freenettunneling.sahanwickraramasinghe.tech
+      Host: scanned-besides-minute-automation.trycloudflare.com
 - name: 🌐 其他地区 (Other) 02 - xiaohe
+  type: vless
+  server: 104.26.0.1
+  port: 2052
+  uuid: 5744e593-1cc8-48fa-b8ca-57cd494fe35b
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /rain1226
+    headers:
+      Host: eu02.123450908.xyz
+- name: 🌐 其他地区 (Other) 03 - xiaohe
   type: vmess
   server: 188.114.96.3
   port: 8443
@@ -34,20 +49,6 @@ proxies:
     path: /lMnsZUN4/
     headers:
       Host: v2ray1.dozapp.xyz
-- name: 🌐 其他地区 (Other) 03 - xiaohe
-  type: vless
-  server: 104.18.47.36
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xx.jimobenpao.com
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: xx.jimobenpao.com
 proxy-groups:
 - name: PROXIES
   type: select
